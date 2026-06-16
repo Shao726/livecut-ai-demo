@@ -1,0 +1,10 @@
+{
+  "name": "livecut-local-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/dev-server.mjs",
+    "check": "node --check src/main.js && node --check src/components.js && node --check src/generators.js && node --check src/pages/workspace.js && node --check src/pages/materials.js && node --check src/pages/scripts.js && node --check src/pages/profile.js"
+  }
+}

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="960" viewBox="0 0 1680 960">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fbfcff"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e7cff"/>
+      <stop offset="1" stop-color="#0757d8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#9aa8bd" flood-opacity=".18"/>
+    </filter>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; }
+      .title { font-size: 42px; font-weight: 900; fill: #0f1117; }
+      .subtitle { font-size: 26px; fill: #5b6472; }
+      .section-title { font-size: 27px; font-weight: 900; fill: #0b66e4; }
+      .h2 { font-size: 25px; font-weight: 900; fill: #111827; }
+      .h3 { font-size: 22px; font-weight: 900; fill: #111827; }
+      .body { font-size: 20px; fill: #374151; }
+      .small { font-size: 16px; fill: #1f2937; }
+      .label { font-size: 22px; font-weight: 800; fill: #111827; }
+      .blue { fill: #0b66e4; }
+      .muted { fill: #4b5563; }
+      .card { fill: #fff; stroke: #d8dee9; stroke-width: 1.5; filter: url(#shadow); }
+      .flat-card { fill: #fff; stroke: #e0e5ef; stroke-width: 1.5; }
+      .field { fill: #fff; stroke: #d9dde6; stroke-width: 1.5; }
+      .panel { fill: #f8fbff; stroke: #dce3ee; stroke-width: 1.5; filter: url(#shadow); }
+    </style>
+  </defs>
+
+  <rect width="1680" height="960" fill="url(#bg)"/>
+  <text x="840" y="54" text-anchor="middle" class="title">MVP样例：AI对标拆解与脚本助手（美瞳带货场景）</text>
+  <text x="840" y="96" text-anchor="middle" class="subtitle">轻原型 + AI Workflow + 真实案例输出</text>
+
+  <rect x="26" y="116" width="874" height="545" rx="14" class="panel"/>
+  <rect x="930" y="116" width="724" height="545" rx="14" class="panel"/>
+  <text x="463" y="156" text-anchor="middle" class="section-title">轻原型：输入什么，产出什么</text>
+  <text x="1292" y="156" text-anchor="middle" class="section-title">AI Workflow：如何从对标到可执行内容</text>
+
+  <rect x="43" y="168" width="839" height="472" rx="14" class="card"/>
+  <text x="463" y="202" text-anchor="middle" class="h2">今天拍什么？一键生成可发短视频脚本与直播话术</text>
+
+  <text x="68" y="258" class="label">场景类目</text>
+  <rect x="198" y="226" width="270" height="48" rx="8" class="field"/>
+  <text x="214" y="257" class="body">美瞳 / 自然通勤</text>
+
+  <text x="68" y="322" class="label">商品卖点</text>
+  <rect x="198" y="290" width="270" height="48" rx="8" class="field"/>
+  <text x="214" y="321" class="body">灰棕色 / 自然放大 / 日抛</text>
+
+  <text x="68" y="386" class="label">目标平台</text>
+  <rect x="198" y="354" width="270" height="48" rx="8" class="field"/>
+  <text x="214" y="385" class="body">抖音 / 小红书</text>
+
+  <text x="68" y="450" class="label">目标人群</text>
+  <rect x="198" y="418" width="270" height="48" rx="8" class="field"/>
+  <text x="214" y="449" class="body">通勤女生 / 淡妆党</text>
+
+  <text x="68" y="514" class="label">对标痛点</text>
+  <rect x="198" y="482" width="300" height="72" rx="8" class="field"/>
+  <text x="214" y="513" class="body">怕戴上太假？近看不自然？</text>
+
+  <rect x="100" y="568" width="260" height="43" rx="9" fill="url(#blue)"/>
+  <text x="230" y="598" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">生成脚本与剪辑草稿</text>
+  <line x1="458" y1="223" x2="458" y2="621" stroke="#e5e9f1" stroke-width="1.5"/>
+
+  <rect x="487" y="219" width="367" height="108" rx="10" class="flat-card"/>
+  <circle cx="519" cy="258" r="20" fill="#e9f2ff"/>
+  <text x="519" y="267" text-anchor="middle" font-size="24" font-weight="900" fill="#0b66e4">★</text>
+  <text x="552" y="253" class="h3">今日推荐脚本方向</text>
+  <circle cx="552" cy="277" r="4.5" fill="#111827"/><text x="574" y="284" class="small">怕太假的人先别划走</text>
+  <circle cx="552" cy="301" r="4.5" fill="#111827"/><text x="574" y="308" class="small">自然放大但不抢妆</text>
+  <circle cx="552" cy="325" r="4.5" fill="#111827"/><text x="574" y="332" class="small">直播间轻促单收口</text>
+
+  <rect x="487" y="341" width="367" height="138" rx="10" class="flat-card"/>
+  <circle cx="519" cy="365" r="20" fill="url(#blue)"/>
+  <text x="519" y="374" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">稿</text>
+  <text x="552" y="375" class="h3">30秒口播脚本</text>
+  <text x="552" y="407" class="small">姐妹，如果你怕美瞳戴上去太假，</text>
+  <text x="552" y="432" class="small">这款可以先看一眼。它不是硬放大，</text>
+  <text x="552" y="457" class="small">是让眼睛更有神，淡妆通勤也自然。</text>
+  <text x="771" y="466" class="small blue" font-weight="800">查看完整脚本 →</text>
+
+  <rect x="487" y="503" width="367" height="105" rx="10" class="flat-card"/>
+  <circle cx="519" cy="527" r="20" fill="url(#blue)"/>
+  <text x="519" y="536" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">剪</text>
+  <text x="552" y="536" class="h3">镜头建议</text>
+  <circle cx="552" cy="559" r="4.5" fill="#111827"/><text x="574" y="566" class="small">近景眼部 + 素眼对比</text>
+  <circle cx="552" cy="583" r="4.5" fill="#111827"/><text x="574" y="590" class="small">字幕强调“不是假眼感”</text>
+  <circle cx="552" cy="607" r="4.5" fill="#111827"/><text x="574" y="614" class="small">结尾给轻购买理由</text>
+
+  <g>
+    <rect x="946" y="172" width="668" height="90" rx="12" class="card"/>
+    <circle cx="987" cy="210" r="20" fill="url(#blue)"/><text x="987" y="219" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">1</text>
+    <path d="M987 234 V280" stroke="#0b66e4" stroke-width="4"/><path d="M977 270 L987 284 L997 270" fill="none" stroke="#0b66e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1030" y="180" width="74" height="74" rx="12" fill="#f5fbff" stroke="#dbe5f2"/>
+    <path d="M1053 205 L1072 200 L1086 214 L1066 235 L1048 217 Z" fill="none" stroke="#1167e8" stroke-width="4"/><circle cx="1072" cy="210" r="3" fill="#1167e8"/>
+    <text x="1128" y="211" class="h2">1. 对标拆解</text>
+    <text x="1128" y="244" class="body">提取钩子、节奏、卖点段与转化结构</text>
+  </g>
+
+  <g>
+    <rect x="946" y="284" width="668" height="90" rx="12" class="card"/>
+    <circle cx="987" cy="322" r="20" fill="url(#blue)"/><text x="987" y="331" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">2</text>
+    <path d="M987 346 V392" stroke="#0b66e4" stroke-width="4"/><path d="M977 382 L987 396 L997 382" fill="none" stroke="#0b66e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1030" y="292" width="74" height="74" rx="12" fill="#f5fbff" stroke="#dbe5f2"/>
+    <path d="M1049 320 q0 -10 14 -10 h12 q14 0 14 13 q0 13 -14 13 h-10 l-11 9 3-12 q-8 -4 -8 -13 z" fill="none" stroke="#1167e8" stroke-width="4"/>
+    <text x="1128" y="323" class="h2">2. 卖点翻译</text>
+    <text x="1128" y="356" class="body">把商品参数转成用户听得懂的口语表达</text>
+  </g>
+
+  <g>
+    <rect x="946" y="396" width="668" height="90" rx="12" class="card"/>
+    <circle cx="987" cy="434" r="20" fill="url(#blue)"/><text x="987" y="443" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">3</text>
+    <path d="M987 458 V504" stroke="#0b66e4" stroke-width="4"/><path d="M977 494 L987 508 L997 494" fill="none" stroke="#0b66e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1030" y="404" width="74" height="74" rx="12" fill="#f5fbff" stroke="#dbe5f2"/>
+    <path d="M1067 420 q18 0 18 18 q0 10 -10 17 v8 h-16 v-8 q-10 -7 -10 -17 q0 -18 18 -18 z" fill="none" stroke="#1167e8" stroke-width="4"/>
+    <text x="1128" y="435" class="h2">3. 脚本生成</text>
+    <text x="1128" y="468" class="body">输出口播、测评、直播切片三类脚本</text>
+  </g>
+
+  <g>
+    <rect x="946" y="508" width="668" height="90" rx="12" class="card"/>
+    <circle cx="987" cy="546" r="20" fill="url(#blue)"/><text x="987" y="555" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">4</text>
+    <rect x="1030" y="516" width="74" height="74" rx="12" fill="#f5fbff" stroke="#dbe5f2"/>
+    <path d="M1054 570 l6 -23 l22 -14 l12 12 l-22 20 z" fill="none" stroke="#1167e8" stroke-width="4"/>
+    <text x="1128" y="547" class="h2">4. 剪辑草稿</text>
+    <text x="1128" y="580" class="body">生成镜头顺序、字幕节奏和直播话术卡</text>
+  </g>
+  <text x="982" y="635" class="body muted">ⓘ 重点不是通用文案生成，而是垂直营销场景下的内容生产工作流。</text>
+
+  <rect x="26" y="684" width="1628" height="246" rx="12" class="panel"/>
+  <text x="840" y="718" text-anchor="middle" class="section-title">真实案例输出：灰棕自然款美瞳上新</text>
+
+  <rect x="44" y="730" width="510" height="176" rx="10" class="flat-card"/>
+  <rect x="68" y="750" width="30" height="30" rx="6" fill="url(#blue)"/><text x="83" y="772" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">拆</text>
+  <text x="112" y="774" class="h3 blue">对标拆解</text>
+  <circle cx="78" cy="807" r="4.5" fill="#111827"/><text x="100" y="815" class="body">前三秒先说“怕太假”痛点</text>
+  <circle cx="78" cy="843" r="4.5" fill="#111827"/><text x="100" y="851" class="body">中段做素眼 / 上眼近景对比</text>
+  <circle cx="78" cy="879" r="4.5" fill="#111827"/><text x="100" y="887" class="body">结尾用轻促单，不做硬广感</text>
+
+  <rect x="564" y="730" width="510" height="176" rx="10" class="flat-card"/>
+  <rect x="588" y="750" width="30" height="30" rx="6" fill="url(#blue)"/><text x="603" y="772" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">稿</text>
+  <text x="632" y="774" class="h3 blue">脚本片段</text>
+  <circle cx="598" cy="807" r="4.5" fill="#111827"/><text x="620" y="815" class="body">如果你也怕美瞳戴上去太假，这款可以先看一眼。</text>
+  <circle cx="598" cy="843" r="4.5" fill="#111827"/><text x="620" y="851" class="body">不是那种一眼夸张的放大，是让眼睛更有神。</text>
+  <circle cx="598" cy="879" r="4.5" fill="#111827"/><text x="620" y="887" class="body">淡妆、通勤、日常出门都比较稳。</text>
+
+  <rect x="1088" y="730" width="510" height="176" rx="10" class="flat-card"/>
+  <rect x="1112" y="750" width="30" height="30" rx="6" fill="url(#blue)"/><text x="1127" y="772" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">镜</text>
+  <text x="1156" y="774" class="h3 blue">镜头建议</text>
+  <circle cx="1122" cy="807" r="4.5" fill="#111827"/><text x="1144" y="815" class="body">近景展示眼部，开头字幕“怕太假？”</text>
+  <circle cx="1122" cy="843" r="4.5" fill="#111827"/><text x="1144" y="851" class="body">拍素眼和上眼对比，突出自然变化</text>
+  <circle cx="1122" cy="879" r="4.5" fill="#111827"/><text x="1144" y="887" class="body">试戴后给结论，顺带点出价格接受度</text>
+</svg>

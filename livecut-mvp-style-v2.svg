@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080">
+  <defs>
+    <radialGradient id="bgGlowA" cx="14%" cy="8%" r="62%">
+      <stop offset="0" stop-color="#2ff5b8" stop-opacity=".28"/>
+      <stop offset=".45" stop-color="#203b52" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#071014" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowB" cx="91%" cy="15%" r="58%">
+      <stop offset="0" stop-color="#ffb86b" stop-opacity=".30"/>
+      <stop offset=".5" stop-color="#3d2b21" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#071014" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowC" cx="48%" cy="92%" r="68%">
+      <stop offset="0" stop-color="#6ba8ff" stop-opacity=".23"/>
+      <stop offset=".52" stop-color="#162133" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#071014" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16242a" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#0c1519" stop-opacity=".96"/>
+    </linearGradient>
+    <linearGradient id="panelLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7efe2"/>
+      <stop offset="1" stop-color="#fffaf0"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41f2b5"/>
+      <stop offset="1" stop-color="#18b6ff"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd36b"/>
+      <stop offset="1" stop-color="#ff7a59"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#75c8ff"/>
+      <stop offset="1" stop-color="#7f8cff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#000" flood-opacity=".34"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000" flood-opacity=".24"/>
+    </filter>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; }
+      .kicker { font-size: 21px; font-weight: 800; letter-spacing: 5px; fill: #41f2b5; }
+      .title { font-size: 58px; font-weight: 950; fill: #fff8eb; letter-spacing: -1px; }
+      .subtitle { font-size: 24px; fill: #adc0bf; }
+      .panel-title { font-size: 28px; font-weight: 950; fill: #fff8eb; }
+      .dark-title { font-size: 25px; font-weight: 950; fill: #172026; }
+      .body { font-size: 21px; fill: #d8e0dc; }
+      .body-dark { font-size: 20px; fill: #2a3439; }
+      .small { font-size: 17px; fill: #aebebd; }
+      .small-dark { font-size: 17px; fill: #556066; }
+      .micro { font-size: 14px; fill: #78908c; letter-spacing: 1px; }
+      .num { font-size: 24px; font-weight: 950; fill: #081014; }
+      .panel { fill: url(#panel); stroke: rgba(255,255,255,.13); stroke-width: 1.5; filter: url(#shadow); }
+      .glass { fill: rgba(255,255,255,.055); stroke: rgba(255,255,255,.12); stroke-width: 1.4; }
+      .cream { fill: url(#panelLight); stroke: rgba(255,255,255,.72); stroke-width: 1.5; filter: url(#soft); }
+      .input { fill: rgba(255,255,255,.08); stroke: rgba(255,255,255,.15); stroke-width: 1.2; }
+      .hairline { stroke: rgba(255,255,255,.12); stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1080" fill="#071014"/>
+  <rect width="1800" height="1080" fill="url(#bgGlowA)"/>
+  <rect width="1800" height="1080" fill="url(#bgGlowB)"/>
+  <rect width="1800" height="1080" fill="url(#bgGlowC)"/>
+
+  <g opacity=".18">
+    <path d="M70 189 C310 94 486 119 674 225 S1056 358 1284 204 S1621 71 1768 162" fill="none" stroke="#fff" stroke-width="1"/>
+    <path d="M34 902 C312 806 490 847 710 908 S1059 1032 1307 892 S1622 750 1780 827" fill="none" stroke="#41f2b5" stroke-width="1"/>
+    <circle cx="146" cy="244" r="2" fill="#fff"/><circle cx="274" cy="190" r="2" fill="#fff"/><circle cx="1468" cy="224" r="2" fill="#fff"/><circle cx="1660" cy="322" r="2" fill="#fff"/>
+  </g>
+
+  <text x="72" y="84" class="kicker">LIVECUT MVP MAP</text>
+  <text x="72" y="150" class="title">真会说 LiveCut：从对标到可执行内容</text>
+  <text x="74" y="193" class="subtitle">面向美瞳 / 美妆 / 穿搭带货创作者的 AI 内容工作台原型图</text>
+  <rect x="1452" y="72" width="268" height="74" rx="37" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.16)"/>
+  <circle cx="1492" cy="109" r="19" fill="url(#mint)"/>
+  <text x="1522" y="118" font-size="23" font-weight="900" fill="#fff8eb">MVP 验证版</text>
+
+  <!-- Left input prototype -->
+  <rect x="64" y="246" width="455" height="640" rx="34" class="panel"/>
+  <text x="98" y="305" class="panel-title">01 输入工作台</text>
+  <text x="98" y="342" class="small">3 分钟补齐对标、商品、风格</text>
+  <line x1="98" y1="374" x2="485" y2="374" class="hairline"/>
+
+  <g>
+    <text x="98" y="423" class="small">场景类目</text>
+    <rect x="98" y="439" width="170" height="48" rx="14" class="input"/><text x="122" y="471" class="body">美瞳</text>
+    <rect x="282" y="439" width="170" height="48" rx="14" fill="rgba(65,242,181,.16)" stroke="rgba(65,242,181,.38)"/><text x="309" y="471" class="body">自然通勤</text>
+  </g>
+  <g>
+    <text x="98" y="532" class="small">对标痛点</text>
+    <rect x="98" y="550" width="354" height="72" rx="18" class="input"/>
+    <text x="121" y="584" class="body">怕戴上太假？近看不自然？</text>
+    <text x="121" y="610" class="small">参考爆款视频开头钩子</text>
+  </g>
+  <g>
+    <text x="98" y="667" class="small">商品卖点</text>
+    <rect x="98" y="685" width="354" height="92" rx="18" class="input"/>
+    <text x="121" y="719" class="body">灰棕色 / 自然放大 / 日抛</text>
+    <text x="121" y="747" class="small">边缘柔和，淡妆通勤可戴</text>
+  </g>
+  <g>
+    <rect x="98" y="810" width="354" height="56" rx="18" fill="url(#mint)"/>
+    <text x="275" y="846" text-anchor="middle" font-size="22" font-weight="950" fill="#061014">生成脚本与剪辑草稿</text>
+  </g>
+
+  <!-- Center workflow -->
+  <rect x="560" y="246" width="680" height="640" rx="36" class="panel"/>
+  <text x="606" y="305" class="panel-title">02 AI Workflow</text>
+  <text x="606" y="342" class="small">把信息压成内容资产，而不是只写一段文案</text>
+
+  <path d="M900 402 V760" stroke="url(#mint)" stroke-width="6" stroke-linecap="round" opacity=".72"/>
+  <g>
+    <circle cx="900" cy="414" r="42" fill="url(#mint)"/>
+    <text x="900" y="423" text-anchor="middle" class="num">1</text>
+    <rect x="656" y="388" width="202" height="86" rx="24" class="glass"/>
+    <text x="686" y="423" class="body">对标拆解</text>
+    <text x="686" y="452" class="small">钩子 / 节奏 / 转化</text>
+    <rect x="942" y="388" width="202" height="86" rx="24" class="glass"/>
+    <text x="972" y="423" class="body">结构标签</text>
+    <text x="972" y="452" class="small">可模仿，不照抄</text>
+  </g>
+  <g>
+    <circle cx="900" cy="536" r="42" fill="url(#amber)"/>
+    <text x="900" y="545" text-anchor="middle" class="num">2</text>
+    <rect x="656" y="510" width="202" height="86" rx="24" class="glass"/>
+    <text x="686" y="545" class="body">卖点翻译</text>
+    <text x="686" y="574" class="small">参数 → 用户语言</text>
+    <rect x="942" y="510" width="202" height="86" rx="24" class="glass"/>
+    <text x="972" y="545" class="body">风险过滤</text>
+    <text x="972" y="574" class="small">禁用词 / 夸大表达</text>
+  </g>
+  <g>
+    <circle cx="900" cy="658" r="42" fill="url(#blue)"/>
+    <text x="900" y="667" text-anchor="middle" class="num">3</text>
+    <rect x="656" y="632" width="202" height="86" rx="24" class="glass"/>
+    <text x="686" y="667" class="body">脚本生成</text>
+    <text x="686" y="696" class="small">口播 / 测评 / 切片</text>
+    <rect x="942" y="632" width="202" height="86" rx="24" class="glass"/>
+    <text x="972" y="667" class="body">去 AI 味</text>
+    <text x="972" y="696" class="small">停顿 / 口癖 / 语气</text>
+  </g>
+  <g>
+    <circle cx="900" cy="780" r="42" fill="#fff8eb"/>
+    <text x="900" y="789" text-anchor="middle" class="num">4</text>
+    <rect x="656" y="754" width="202" height="86" rx="24" class="glass"/>
+    <text x="686" y="789" class="body">剪辑草稿</text>
+    <text x="686" y="818" class="small">镜头 / 字幕 / 节奏</text>
+    <rect x="942" y="754" width="202" height="86" rx="24" class="glass"/>
+    <text x="972" y="789" class="body">导出执行</text>
+    <text x="972" y="818" class="small">剪映 / 直播卡 / 飞书</text>
+  </g>
+
+  <!-- Right output board -->
+  <rect x="1282" y="246" width="454" height="640" rx="34" class="cream"/>
+  <text x="1322" y="306" class="dark-title">03 真实输出资产</text>
+  <text x="1322" y="341" class="small-dark">灰棕自然款美瞳上新</text>
+
+  <g>
+    <rect x="1322" y="384" width="370" height="116" rx="24" fill="#172026"/>
+    <rect x="1346" y="408" width="44" height="44" rx="13" fill="url(#mint)"/>
+    <text x="1368" y="438" text-anchor="middle" font-size="20" font-weight="950" fill="#071014">拆</text>
+    <text x="1408" y="426" font-size="23" font-weight="950" fill="#fff8eb">对标拆解卡</text>
+    <text x="1408" y="462" class="small">前三秒说“怕太假”</text>
+    <text x="1408" y="486" class="small">中段素眼 / 上眼近景对比</text>
+  </g>
+  <g>
+    <rect x="1322" y="526" width="370" height="138" rx="24" fill="#fffaf0" stroke="#d9cdb7"/>
+    <text x="1352" y="566" class="dark-title">30 秒口播片段</text>
+    <text x="1352" y="604" class="body-dark">如果你也怕美瞳戴上去太假，</text>
+    <text x="1352" y="632" class="body-dark">这款可以先看一眼。不是硬放大，</text>
+    <text x="1352" y="660" class="body-dark">是让眼睛更有神。</text>
+  </g>
+  <g>
+    <rect x="1322" y="690" width="370" height="126" rx="24" fill="#172026"/>
+    <rect x="1346" y="714" width="44" height="44" rx="13" fill="url(#amber)"/>
+    <text x="1368" y="744" text-anchor="middle" font-size="20" font-weight="950" fill="#071014">剪</text>
+    <text x="1408" y="733" font-size="23" font-weight="950" fill="#fff8eb">镜头建议</text>
+    <text x="1408" y="769" class="small">近景眼部 + 素眼对比</text>
+    <text x="1408" y="794" class="small">字幕强调“不是假眼感”</text>
+  </g>
+
+  <!-- Bottom validation strip -->
+  <rect x="64" y="925" width="1672" height="96" rx="30" fill="rgba(255,255,255,.075)" stroke="rgba(255,255,255,.14)"/>
+  <g>
+    <circle cx="121" cy="973" r="18" fill="url(#mint)"/>
+    <text x="154" y="981" font-size="23" font-weight="950" fill="#fff8eb">验证目标</text>
+    <text x="292" y="981" class="body">用户 3 分钟完成输入，愿意把脚本直接拿去拍 / 播</text>
+  </g>
+  <line x1="820" y1="948" x2="820" y2="998" class="hairline"/>
+  <g>
+    <circle cx="874" cy="973" r="18" fill="url(#amber)"/>
+    <text x="907" y="981" font-size="23" font-weight="950" fill="#fff8eb">MVP 边界</text>
+    <text x="1045" y="981" class="body">先做剪辑建议，不做全自动成片；先验证低 AI 味内容质量</text>
+  </g>
+</svg>

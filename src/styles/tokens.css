@@ -1,0 +1,20 @@
+:root {
+  --bg: #0b0f12;
+  --panel: rgba(17, 23, 28, .86);
+  --panel-solid: #11171c;
+  --card: rgba(255, 255, 255, .07);
+  --card-strong: rgba(255, 255, 255, .11);
+  --ink: #f7f2e8;
+  --muted: #9facb6;
+  --soft: #d7e0e6;
+  --line: rgba(255, 255, 255, .12);
+  --green: #9cffbd;
+  --lime: #efff7a;
+  --orange: #ff895b;
+  --blue: #79b8ff;
+  --pink: #ff7ab6;
+  --shadow: 0 28px 90px rgba(0, 0, 0, .42);
+  --radius: 22px;
+  --radius-sm: 16px;
+  --radius-xs: 12px;
+}
